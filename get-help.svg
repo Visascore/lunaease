@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-labelledby="title desc">
+  <title id="title">Get medical help illustration</title>
+  <desc id="desc">A medical cross, alert marker, and care card for symptoms that need help.</desc>
+  <rect width="720" height="300" rx="28" fill="#fff7ed"/>
+  <rect x="98" y="70" width="190" height="160" rx="24" fill="#ffffff"/>
+  <path d="M181 104h28v34h34v28h-34v34h-28v-34h-34v-28h34v-34Z" fill="#ba4a65"/>
+  <path d="M431 66l112 196H319L431 66Z" fill="#b87918"/>
+  <rect x="421" y="130" width="20" height="62" rx="10" fill="#ffffff"/>
+  <circle cx="431" cy="214" r="11" fill="#ffffff"/>
+  <rect x="498" y="82" width="124" height="148" rx="18" fill="#ffffff"/>
+  <rect x="522" y="112" width="76" height="14" rx="7" fill="#277a75"/>
+  <rect x="522" y="146" width="56" height="12" rx="6" fill="#dfd5d1"/>
+  <rect x="522" y="176" width="70" height="12" rx="6" fill="#dfd5d1"/>
+</svg>

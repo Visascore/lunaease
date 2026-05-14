@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-labelledby="title desc">
+  <title id="title">Share progress illustration</title>
+  <desc id="desc">A phone with progress bars connected to supportive friends.</desc>
+  <rect width="720" height="300" rx="28" fill="#f3ece8"/>
+  <rect x="276" y="42" width="168" height="222" rx="28" fill="#2d2425"/>
+  <rect x="294" y="68" width="132" height="168" rx="16" fill="#ffffff"/>
+  <rect x="316" y="94" width="84" height="14" rx="7" fill="#ba4a65"/>
+  <rect x="316" y="128" width="98" height="14" rx="7" fill="#dfd5d1"/>
+  <rect x="316" y="158" width="72" height="14" rx="7" fill="#dfd5d1"/>
+  <rect x="316" y="188" width="88" height="14" rx="7" fill="#277a75"/>
+  <circle cx="360" cy="249" r="8" fill="#ffffff"/>
+  <circle cx="150" cy="128" r="44" fill="#ffffff"/>
+  <circle cx="150" cy="112" r="18" fill="#ba4a65"/>
+  <path d="M110 178c10-27 70-27 80 0" fill="none" stroke="#ba4a65" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="570" cy="128" r="44" fill="#ffffff"/>
+  <circle cx="570" cy="112" r="18" fill="#277a75"/>
+  <path d="M530 178c10-27 70-27 80 0" fill="none" stroke="#277a75" stroke-width="16" stroke-linecap="round"/>
+  <path d="M207 141h50M463 141h50" fill="none" stroke="#b87918" stroke-width="10" stroke-linecap="round"/>
+  <path d="M247 124l18 17-18 17M473 124l-18 17 18 17" fill="none" stroke="#b87918" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

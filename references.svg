@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-labelledby="title desc">
+  <title id="title">Trusted references illustration</title>
+  <desc id="desc">Open guide pages with check marks for trusted health references.</desc>
+  <rect width="720" height="300" rx="28" fill="#eef4f1"/>
+  <path d="M134 72h200c28 0 50 22 50 50v126H184c-28 0-50-22-50-50V72Z" fill="#ffffff"/>
+  <path d="M386 122c0-28 22-50 50-50h150v126c0 28-22 50-50 50H386V122Z" fill="#ffffff"/>
+  <path d="M386 88v160" stroke="#dfd5d1" stroke-width="8"/>
+  <rect x="176" y="112" width="116" height="14" rx="7" fill="#ba4a65"/>
+  <rect x="176" y="148" width="136" height="12" rx="6" fill="#dfd5d1"/>
+  <rect x="176" y="180" width="96" height="12" rx="6" fill="#dfd5d1"/>
+  <rect x="440" y="112" width="96" height="14" rx="7" fill="#277a75"/>
+  <rect x="440" y="148" width="118" height="12" rx="6" fill="#dfd5d1"/>
+  <rect x="440" y="180" width="82" height="12" rx="6" fill="#dfd5d1"/>
+  <circle cx="592" cy="204" r="36" fill="#277a75"/>
+  <path d="M575 204l12 12 27-31" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

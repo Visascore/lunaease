@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-labelledby="title desc">
+  <title id="title">Sexual health illustration</title>
+  <desc id="desc">A shield, heart, and testing card showing protection, testing, and communication.</desc>
+  <rect width="720" height="300" rx="28" fill="#f3ece8"/>
+  <circle cx="145" cy="145" r="88" fill="#ffffff"/>
+  <path d="M145 66l77 30v58c0 53-34 89-77 106-43-17-77-53-77-106V96l77-30Z" fill="#277a75"/>
+  <path d="M145 111c15-24 53-13 53 18 0 34-53 62-53 62s-53-28-53-62c0-31 38-42 53-18Z" fill="#f6f2ee"/>
+  <rect x="282" y="72" width="166" height="170" rx="18" fill="#ffffff"/>
+  <rect x="306" y="102" width="118" height="16" rx="8" fill="#ba4a65"/>
+  <rect x="306" y="138" width="92" height="14" rx="7" fill="#dfd5d1"/>
+  <rect x="306" y="170" width="106" height="14" rx="7" fill="#dfd5d1"/>
+  <circle cx="414" cy="208" r="18" fill="#277a75"/>
+  <path d="M405 208l7 7 14-17" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="none" stroke="#8d3148" stroke-linecap="round" stroke-width="14">
+    <path d="M525 117c22-30 68-16 68 22 0 43-68 80-68 80s-68-37-68-80c0-38 46-52 68-22Z"/>
+    <path d="M490 242h70"/>
+  </g>
+</svg>

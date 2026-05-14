@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-labelledby="title desc">
+  <title id="title">Balanced diet illustration</title>
+  <desc id="desc">A plate of protein, greens, grains, fruit, and a glass of water.</desc>
+  <rect width="720" height="300" rx="28" fill="#eef4f1"/>
+  <circle cx="250" cy="150" r="104" fill="#ffffff"/>
+  <circle cx="250" cy="150" r="80" fill="#f6f2ee"/>
+  <path d="M250 70a80 80 0 0 1 80 80h-80V70Z" fill="#277a75"/>
+  <path d="M330 150a80 80 0 0 1-80 80v-80h80Z" fill="#b87918"/>
+  <path d="M250 230a80 80 0 0 1-80-80h80v80Z" fill="#69815f"/>
+  <path d="M170 150a80 80 0 0 1 80-80v80h-80Z" fill="#ba4a65"/>
+  <rect x="420" y="78" width="76" height="166" rx="28" fill="#ffffff"/>
+  <path d="M432 128h52v78c0 14-12 26-26 26s-26-12-26-26v-78Z" fill="#9bd7d3"/>
+  <circle cx="562" cy="126" r="42" fill="#ba4a65"/>
+  <path d="M561 91c10-18 27-23 43-17-2 17-15 30-35 32" fill="#69815f"/>
+  <rect x="520" y="190" width="116" height="34" rx="17" fill="#ffffff"/>
+  <circle cx="548" cy="207" r="12" fill="#277a75"/>
+  <rect x="570" y="199" width="46" height="16" rx="8" fill="#dfd5d1"/>
+</svg>
